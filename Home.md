@@ -8,18 +8,18 @@ Welcome to the CSEE5590-490-Python-DL wiki!
 
 ## Question 1:
 
-![q1]([https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/q1.png](q1))
+![q1](https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/q1.png)
 
 
-![]([https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/o1.png](o1))
+![o1](https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/o1.png)
 
  
 ## Question 2:
 
-[https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/q2.png](q2)
+![q2](https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/q2.png)
 
 
-[https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/o2.png](o2)
+![o2](https://github.com/chanduhub/CSEE5590-490-Python-DL/blob/master/ICP/ICP%204/o2.png)
 
  
 ## Question 3:
