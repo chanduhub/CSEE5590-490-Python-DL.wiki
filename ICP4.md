@@ -5,6 +5,8 @@ Welcome to the CSEE5590-490-Python-DL wiki!
 			### Chandrasekhar pentakota
 			### 16267781
 
+video link :::  [https://youtu.be/vl0bBVslyqM](video)
+
 
 ## Question 1:
 
